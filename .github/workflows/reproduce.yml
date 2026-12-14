@@ -1,0 +1,37 @@
+name: Reproduce CS950 statistical analysis
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/statistical_analysis.py'
+      - '03_statistical_analysis.ipynb'
+      - 'data/processed/analysis_cohort_revised.csv'
+      - 'data/raw/transfermarket/player_valuations.csv'
+      - 'requirements.txt'
+      - '.github/workflows/reproduce.yml'
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/statistical_analysis.py
+      - run: jupyter nbconvert --execute --to notebook --output 03_statistical_analysis.executed.ipynb --ExecutePreprocessor.timeout=300 03_statistical_analysis.ipynb
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reproduced-analysis
+          path: |
+            report/results_python.json
+            report/influence_diagnostics.csv
+            report/efficiency_*.csv
+            figures/*.pdf
+            03_statistical_analysis.executed.ipynb
