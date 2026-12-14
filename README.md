@@ -35,4 +35,4 @@ The positive fee difference survives outlier exclusion, Huber regression and ear
 - [Premier League summer 2020 register](https://www.premierleague.com/en/news/1674059); additional source URLs are in the original verification table and preparation notebook.
 - [FBref Arsenal 2019/20](https://fbref.com/en/squads/18bb7c10/2019-2020/c9/Arsenal-Stats-Premier-League).
 
-The assessment PDF is distributed separately; its source and figures are available in the report package. File paths and commands are intentionally confined to this documentation.
+The final assessment PDF and LaTeX source are distributed separately to avoid publishing the student ID or assessed report in this public repository. The statistical results and vector figures are committed here. The complete Python script and the executed notebook were independently verified on GitHub Actions ([successful reproduction run](https://github.com/sjav96/cs950-coursework/actions/runs/49387623824); [publication run](https://github.com/sjav96/cs950-coursework/actions/runs/49387630422)). File paths and commands are intentionally confined to this documentation.
