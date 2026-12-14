@@ -1,0 +1,3388 @@
+{
+  "coverage": [
+    {
+      "big": 1,
+      "n": 112,
+      "pre": 97,
+      "post": 86,
+      "paired": 81,
+      "post2": 51,
+      "rapid": 4,
+      "missingPrePlayed": 5,
+      "missingPostPlayed": 4,
+      "types": {
+        "permanent": 56,
+        "loan": 13,
+        "unmarked_arrival": 43
+      }
+    },
+    {
+      "big": 0,
+      "n": 266,
+      "pre": 178,
+      "post": 211,
+      "paired": 148,
+      "post2": 91,
+      "rapid": 2,
+      "missingPrePlayed": 10,
+      "missingPostPlayed": 18,
+      "types": {
+        "permanent": 109,
+        "loan": 67,
+        "unmarked_arrival": 90
+      }
+    }
+  ],
+  "fee": {
+    "unadjusted": {
+      "n": 188,
+      "big": 72,
+      "estimate": 163.29369890872326,
+      "lo": 107.02689394704535,
+      "hi": 242.96112236285475,
+      "valid": 1000,
+      "r2": 0.3340546181780044
+    },
+    "adjusted": {
+      "n": 188,
+      "big": 72,
+      "estimate": 30.624324595144753,
+      "lo": 13.18052242875504,
+      "hi": 62.492601901763756,
+      "valid": 1000,
+      "r2": 0.7261422187851396
+    },
+    "overlap": {
+      "n": 149,
+      "big": 51,
+      "estimate": 25.488731397207037,
+      "lo": 3.8217802217761108,
+      "hi": 54.007286310367796,
+      "valid": 1000,
+      "r2": 0.6928384694024823
+    },
+    "permanent": {
+      "n": 103,
+      "big": 44,
+      "estimate": 41.91277326386012,
+      "lo": 19.083449414847145,
+      "hi": 74.68261057494333,
+      "valid": 1000,
+      "r2": 0.7548361900130083
+    },
+    "same_seasons": {
+      "n": 103,
+      "big": 44,
+      "estimate": 41.91277326386012,
+      "lo": 19.083449414847145,
+      "hi": 74.68261057494333,
+      "valid": 1000,
+      "r2": 0.7548361900130083
+    },
+    "range": [
+      6500000,
+      50000000
+    ],
+    "shared_seasons": [
+      "2018",
+      "2019",
+      "2023"
+    ],
+    "leaveClub": [
+      [
+        "Liverpool",
+        26.45396117321485
+      ],
+      [
+        "Arsenal",
+        31.786700450493434
+      ],
+      [
+        "Man City",
+        33.03108738929663
+      ],
+      [
+        "Chelsea",
+        26.877246904638213
+      ],
+      [
+        "Man Utd",
+        27.73172500935151
+      ],
+      [
+        "Tottenham",
+        38.731207140497936
+      ]
+    ],
+    "leaveYear": [
+      [
+        "2018",
+        29.613121690804693
+      ],
+      [
+        "2019",
+        32.680342084317054
+      ],
+      [
+        "2020",
+        36.8486388419316
+      ],
+      [
+        "2021",
+        31.240210682356366
+      ],
+      [
+        "2022",
+        31.09174603560331
+      ],
+      [
+        "2023",
+        17.659460554861226
+      ]
+    ]
+  },
+  "adaptation": {
+    "international": {
+      "n": 221,
+      "big": 80,
+      "estimate": -0.055291805408778365,
+      "lo": -0.09158005189964878,
+      "hi": -0.011910165749210862,
+      "valid": 1000,
+      "r2": 0.34288622293745175
+    },
+    "big": {
+      "n": 221,
+      "big": 80,
+      "estimate": 0.0575591642413768,
+      "lo": 0.005234107850834035,
+      "hi": 0.11572735759051404,
+      "valid": 1000,
+      "r2": 0.34288622293745175
+    },
+    "groups": [
+      {
+        "big": 1,
+        "international": 0,
+        "n": 31,
+        "median": 0.04999999999999982
+      },
+      {
+        "big": 1,
+        "international": 1,
+        "n": 49,
+        "median": -0.1200000000000001
+      },
+      {
+        "big": 0,
+        "international": 0,
+        "n": 51,
+        "median": 0.019999999999999574
+      },
+      {
+        "big": 0,
+        "international": 1,
+        "n": 90,
+        "median": -0.08000000000000007
+      }
+    ],
+    "longitudinal": [
+      {
+        "big": 1,
+        "international": 0,
+        "eligible": 19,
+        "n": 15,
+        "year1": -0.10999999999999943,
+        "year2": 0.08000000000000007,
+        "change2": 0.09999999999999964
+      },
+      {
+        "big": 1,
+        "international": 1,
+        "eligible": 37,
+        "n": 30,
+        "year1": -0.1299999999999999,
+        "year2": -0.14500000000000002,
+        "change2": 0.015000000000000124
+      },
+      {
+        "big": 0,
+        "international": 0,
+        "eligible": 38,
+        "n": 18,
+        "year1": 0.024999999999999467,
+        "year2": 0.05500000000000016,
+        "change2": 0.04500000000000037
+      },
+      {
+        "big": 0,
+        "international": 1,
+        "eligible": 75,
+        "n": 41,
+        "year1": -0.08000000000000007,
+        "year2": -0.08000000000000007,
+        "change2": -0.010000000000000675
+      }
+    ]
+  },
+  "efficiency": {
+    "rating": {
+      "n": 156,
+      "fee_mae": 0.35962354470535546,
+      "fee_r2": 0.6185778706387677,
+      "sport_mae": 0.12632674095689103,
+      "sport_r2": 0.26900384726842597,
+      "groups": [
+        {
+          "big": 1,
+          "n": 60,
+          "rho": 0.16610169491525423,
+          "lo": -0.01042611060743427,
+          "hi": 0.3180381598969917
+        },
+        {
+          "big": 0,
+          "n": 96,
+          "rho": 0.1031334780249593,
+          "lo": -0.11523685605526006,
+          "hi": 0.30790501446344065
+        }
+      ],
+      "examples": [
+        {
+          "player": "Josko Gvardiol",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 90000000,
+          "fee_gap": 41.89700329386517,
+          "sport_gap": 0.41697807079455096
+        },
+        {
+          "player": "Fabian Schär",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2018",
+          "fee": 4000000,
+          "fee_gap": -44.68178529234885,
+          "sport_gap": 0.4160408008877514
+        },
+        {
+          "player": "James Maddison",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 46300000,
+          "fee_gap": -30.045181064788185,
+          "sport_gap": 0.4078083170343305
+        },
+        {
+          "player": "Pierre-Emerick Aubameyang",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -12.37830220292602,
+          "sport_gap": -0.42784734285024406
+        },
+        {
+          "player": "Mason Mount",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 67700000,
+          "fee_gap": 9.482500160982124,
+          "sport_gap": -0.4152179005792753
+        },
+        {
+          "player": "Timo Werner",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2020",
+          "fee": 53000000,
+          "fee_gap": -21.372951502409936,
+          "sport_gap": -0.41006927742066424
+        }
+      ],
+      "points": [
+        {
+          "player": "Lukasz Fabianski",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 8000000,
+          "fee_gap": -14.181047874071611,
+          "sport_gap": 0.023429311749535664
+        },
+        {
+          "player": "Jonny Evans",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2018",
+          "fee": 4000000,
+          "fee_gap": -70.90588806546437,
+          "sport_gap": 0.007567149073070212
+        },
+        {
+          "player": "Issa Diop",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 25000000,
+          "fee_gap": -19.09349950755712,
+          "sport_gap": 0.10933688977440603
+        },
+        {
+          "player": "Fabinho",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 45000000,
+          "fee_gap": -9.548484946695918,
+          "sport_gap": -0.18822991220919327
+        },
+        {
+          "player": "Bernd Leno",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2018",
+          "fee": 25000000,
+          "fee_gap": 10.06472916321305,
+          "sport_gap": -0.007810910412458405
+        },
+        {
+          "player": "Naby Keïta",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 60000000,
+          "fee_gap": -0.35239881417221275,
+          "sport_gap": -0.21497481619740366
+        },
+        {
+          "player": "Sokratis Papastathopoulos",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2018",
+          "fee": 16000000,
+          "fee_gap": 5.016193285126272,
+          "sport_gap": -0.04600091387875693
+        },
+        {
+          "player": "Adam Masina",
+          "club": "Watford",
+          "big": 0,
+          "season": "2018",
+          "fee": 5000000,
+          "fee_gap": -52.03506627441601,
+          "sport_gap": 0.05693049120085014
+        },
+        {
+          "player": "Bernardo",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2018",
+          "fee": 10000000,
+          "fee_gap": -10.619729457568189,
+          "sport_gap": 0.20186198349328688
+        },
+        {
+          "player": "Riyad Mahrez",
+          "club": "Man City",
+          "big": 1,
+          "season": "2018",
+          "fee": 67800000,
+          "fee_gap": 52.20521167479664,
+          "sport_gap": 0.30961348067762806
+        },
+        {
+          "player": "Lucas Torreira",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2018",
+          "fee": 28650000,
+          "fee_gap": -24.935086209531498,
+          "sport_gap": -0.06879517572483085
+        },
+        {
+          "player": "Xherdan Shaqiri",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 14700000,
+          "fee_gap": -46.58993426254921,
+          "sport_gap": -0.051405531349425715
+        },
+        {
+          "player": "Jannik Vestergaard",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2018",
+          "fee": 25000000,
+          "fee_gap": 46.73355707381588,
+          "sport_gap": 0.029333234017475895
+        },
+        {
+          "player": "Jorginho",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2018",
+          "fee": 57000000,
+          "fee_gap": 62.96251245746964,
+          "sport_gap": 0.12403295807060744
+        },
+        {
+          "player": "Felipe Anderson",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 38000000,
+          "fee_gap": 17.1878291164332,
+          "sport_gap": 0.17337894129966624
+        },
+        {
+          "player": "Yves Bissouma",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2018",
+          "fee": 16800000,
+          "fee_gap": 22.5637129105171,
+          "sport_gap": -0.19255536282101193
+        },
+        {
+          "player": "Alisson",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 72500000,
+          "fee_gap": -14.896088108838928,
+          "sport_gap": -0.10059829962592914
+        },
+        {
+          "player": "Richarlison",
+          "club": "Everton",
+          "big": 0,
+          "season": "2018",
+          "fee": 39200000,
+          "fee_gap": -10.217623543137108,
+          "sport_gap": -0.076889112399531
+        },
+        {
+          "player": "João Moutinho",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2018",
+          "fee": 5600000,
+          "fee_gap": -39.93421072344698,
+          "sport_gap": 0.25996759211319276
+        },
+        {
+          "player": "Fabian Schär",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2018",
+          "fee": 4000000,
+          "fee_gap": -44.68178529234885,
+          "sport_gap": 0.4160408008877514
+        },
+        {
+          "player": "Yoshinori Muto",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2018",
+          "fee": 10700000,
+          "fee_gap": 22.388186668929837,
+          "sport_gap": -0.1560531991661751
+        },
+        {
+          "player": "Cheikhou Kouyaté",
+          "club": "Crystal Palace",
+          "big": 0,
+          "season": "2018",
+          "fee": 10700000,
+          "fee_gap": -12.597947616168753,
+          "sport_gap": -0.1062124649884506
+        },
+        {
+          "player": "Rachid Ghezzal",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2018",
+          "fee": 14000000,
+          "fee_gap": 111.19130740283669,
+          "sport_gap": -0.012279939191028433
+        },
+        {
+          "player": "Jefferson Lerma",
+          "club": "Bournemouth",
+          "big": 0,
+          "season": "2018",
+          "fee": 30500000,
+          "fee_gap": 691.616784299921,
+          "sport_gap": 0.06224079891291279
+        },
+        {
+          "player": "Kepa Arrizabalaga",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2018",
+          "fee": 80000000,
+          "fee_gap": 112.66696421899012,
+          "sport_gap": -0.174834772119544
+        },
+        {
+          "player": "Martín Montoya",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2018",
+          "fee": 7000000,
+          "fee_gap": -32.52258681360677,
+          "sport_gap": -0.2550240066545193
+        },
+        {
+          "player": "Frank Anguissa",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2018",
+          "fee": 24850000,
+          "fee_gap": 6.336650609810356,
+          "sport_gap": -0.19932435460932219
+        },
+        {
+          "player": "Matt Targett",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2019",
+          "fee": 15500000,
+          "fee_gap": 5.566644353094406,
+          "sport_gap": 0.04099636383260119
+        },
+        {
+          "player": "Aaron Wan-Bissaka",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2019",
+          "fee": 55000000,
+          "fee_gap": 13.884210354720869,
+          "sport_gap": 0.06460459069813229
+        },
+        {
+          "player": "Pablo Fornals",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2019",
+          "fee": 28000000,
+          "fee_gap": -4.978144185789346,
+          "sport_gap": -0.13136513207503864
+        },
+        {
+          "player": "Tanguy Ndombélé",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2019",
+          "fee": 62000000,
+          "fee_gap": 8.949616824254685,
+          "sport_gap": -0.05375180458519413
+        },
+        {
+          "player": "Ayoze Pérez",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2019",
+          "fee": 33400000,
+          "fee_gap": 36.6173507249795,
+          "sport_gap": 0.0437161089253042
+        },
+        {
+          "player": "Rodri",
+          "club": "Man City",
+          "big": 1,
+          "season": "2019",
+          "fee": 70000000,
+          "fee_gap": -22.035071500339896,
+          "sport_gap": 0.09932973400152267
+        },
+        {
+          "player": "Björn Engels",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2019",
+          "fee": 8000000,
+          "fee_gap": -24.66860731050543,
+          "sport_gap": -0.05520161853614969
+        },
+        {
+          "player": "Sébastien Haller",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2019",
+          "fee": 50000000,
+          "fee_gap": -2.514643696558472,
+          "sport_gap": 0.07834806711164788
+        },
+        {
+          "player": "Joelinton",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2019",
+          "fee": 43500000,
+          "fee_gap": 26.346826782291437,
+          "sport_gap": -0.10962693327779771
+        },
+        {
+          "player": "Philip Billing",
+          "club": "Bournemouth",
+          "big": 0,
+          "season": "2019",
+          "fee": 16500000,
+          "fee_gap": -9.300480375889302,
+          "sport_gap": 0.04811381335342624
+        },
+        {
+          "player": "Nicolas Pépé",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2019",
+          "fee": 80000000,
+          "fee_gap": 28.18786711069905,
+          "sport_gap": 0.03956739569909562
+        },
+        {
+          "player": "Tom Heaton",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2019",
+          "fee": 8800000,
+          "fee_gap": 97.92073012226231,
+          "sport_gap": -0.027054271441842026
+        },
+        {
+          "player": "Allan Saint-Maximin",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2019",
+          "fee": 18000000,
+          "fee_gap": -44.83330251009935,
+          "sport_gap": 0.11756367102719345
+        },
+        {
+          "player": "Moise Kean",
+          "club": "Everton",
+          "big": 0,
+          "season": "2019",
+          "fee": 27500000,
+          "fee_gap": -56.280909511905186,
+          "sport_gap": -0.10910528312402779
+        },
+        {
+          "player": "Harry Maguire",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2019",
+          "fee": 87000000,
+          "fee_gap": 100.19042090782067,
+          "sport_gap": 0.1613619741285346
+        },
+        {
+          "player": "João Cancelo",
+          "club": "Man City",
+          "big": 1,
+          "season": "2019",
+          "fee": 65000000,
+          "fee_gap": 68.04533021301278,
+          "sport_gap": 0.276797637535938
+        },
+        {
+          "player": "Alex Iwobi",
+          "club": "Everton",
+          "big": 0,
+          "season": "2019",
+          "fee": 30400000,
+          "fee_gap": -6.478630065458208,
+          "sport_gap": -0.05250573980208806
+        },
+        {
+          "player": "Ismaïla Sarr",
+          "club": "Watford",
+          "big": 0,
+          "season": "2019",
+          "fee": 30000000,
+          "fee_gap": -39.54643523745374,
+          "sport_gap": -0.14698076092149215
+        },
+        {
+          "player": "Emil Krafth",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2019",
+          "fee": 5400000,
+          "fee_gap": 4.4767773794286985,
+          "sport_gap": -0.06388055618631316
+        },
+        {
+          "player": "Dennis Praet",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2019",
+          "fee": 19200000,
+          "fee_gap": -13.675904725327587,
+          "sport_gap": -0.13086422648908247
+        },
+        {
+          "player": "Timo Werner",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2020",
+          "fee": 53000000,
+          "fee_gap": -21.372951502409936,
+          "sport_gap": -0.41006927742066424
+        },
+        {
+          "player": "Ferran Torres",
+          "club": "Man City",
+          "big": 1,
+          "season": "2020",
+          "fee": 33500000,
+          "fee_gap": -52.757649296131504,
+          "sport_gap": -0.12218698422483332
+        },
+        {
+          "player": "Pierre-Emile Højbjerg",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2020",
+          "fee": 16600000,
+          "fee_gap": -41.382983645890505,
+          "sport_gap": 0.05136140909541176
+        },
+        {
+          "player": "Robin Koch",
+          "club": "Leeds",
+          "big": 0,
+          "season": "2020",
+          "fee": 13000000,
+          "fee_gap": -40.21830515445864,
+          "sport_gap": 0.027421847113647146
+        },
+        {
+          "player": "Gabriel",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2020",
+          "fee": 26000000,
+          "fee_gap": -7.318324607420188,
+          "sport_gap": -0.09659113893624038
+        },
+        {
+          "player": "Timothy Castagne",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2020",
+          "fee": 20900000,
+          "fee_gap": 19.190900442994888,
+          "sport_gap": 0.006479854138799368
+        },
+        {
+          "player": "Allan",
+          "club": "Everton",
+          "big": 0,
+          "season": "2020",
+          "fee": 24600000,
+          "fee_gap": 75.25445311996678,
+          "sport_gap": 0.02252308317387719
+        },
+        {
+          "player": "Callum Wilson",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2020",
+          "fee": 22250000,
+          "fee_gap": 28.022000854556158,
+          "sport_gap": 0.1208145612048952
+        },
+        {
+          "player": "Nélson Semedo",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2020",
+          "fee": 32000000,
+          "fee_gap": -0.8991842005232011,
+          "sport_gap": -0.09959864898376747
+        },
+        {
+          "player": "Wesley Fofana",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2020",
+          "fee": 35000000,
+          "fee_gap": 100.59004400983775,
+          "sport_gap": 0.18780364532799432
+        },
+        {
+          "player": "Ben Godfrey",
+          "club": "Everton",
+          "big": 0,
+          "season": "2020",
+          "fee": 27500000,
+          "fee_gap": 25.267488754753657,
+          "sport_gap": 0.14192917409524064
+        },
+        {
+          "player": "Imrân Louza",
+          "club": "Watford",
+          "big": 0,
+          "season": "2021",
+          "fee": 10000000,
+          "fee_gap": -30.197050609971722,
+          "sport_gap": 0.1588994176009848
+        },
+        {
+          "player": "Milot Rashica",
+          "club": "Norwich",
+          "big": 0,
+          "season": "2021",
+          "fee": 11000000,
+          "fee_gap": 5.4019821279076785,
+          "sport_gap": -0.05733026254210749
+        },
+        {
+          "player": "Boubakary Soumaré",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2021",
+          "fee": 20000000,
+          "fee_gap": -32.580660050804205,
+          "sport_gap": -0.196369440627838
+        },
+        {
+          "player": "Romain Perraud",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2021",
+          "fee": 12000000,
+          "fee_gap": -4.86322144088697,
+          "sport_gap": -0.22341563823673116
+        },
+        {
+          "player": "Pierre Lees-Melou",
+          "club": "Norwich",
+          "big": 0,
+          "season": "2021",
+          "fee": 3900000,
+          "fee_gap": -51.77949672672294,
+          "sport_gap": 0.023818434390525667
+        },
+        {
+          "player": "Jadon Sancho",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2021",
+          "fee": 85000000,
+          "fee_gap": -18.099936144318896,
+          "sport_gap": -0.24552044255721395
+        },
+        {
+          "player": "Ben White",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2021",
+          "fee": 58500000,
+          "fee_gap": 122.40925623963297,
+          "sport_gap": 0.06159949053977343
+        },
+        {
+          "player": "Leon Bailey",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2021",
+          "fee": 32000000,
+          "fee_gap": -1.038987138078071,
+          "sport_gap": -0.13657644851886896
+        },
+        {
+          "player": "Danny Ings",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2021",
+          "fee": 29400000,
+          "fee_gap": 61.890141140120804,
+          "sport_gap": -0.03249888901557352
+        },
+        {
+          "player": "Jack Grealish",
+          "club": "Man City",
+          "big": 1,
+          "season": "2021",
+          "fee": 117500000,
+          "fee_gap": 50.48562285041315,
+          "sport_gap": -0.05355549829457562
+        },
+        {
+          "player": "Josh Sargent",
+          "club": "Norwich",
+          "big": 0,
+          "season": "2021",
+          "fee": 9500000,
+          "fee_gap": -25.195496691361086,
+          "sport_gap": 0.00525658552887176
+        },
+        {
+          "player": "Yoane Wissa",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2021",
+          "fee": 10000000,
+          "fee_gap": -23.414400002405795,
+          "sport_gap": 0.07119867104578326
+        },
+        {
+          "player": "Romelu Lukaku",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2021",
+          "fee": 113000000,
+          "fee_gap": 134.35858504760515,
+          "sport_gap": -0.015184145842582097
+        },
+        {
+          "player": "Raphaël Varane",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2021",
+          "fee": 40000000,
+          "fee_gap": -18.234849759038035,
+          "sport_gap": -0.033203116634549446
+        },
+        {
+          "player": "Aaron Ramsdale",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2021",
+          "fee": 28000000,
+          "fee_gap": 5.0762875603325694,
+          "sport_gap": -0.031238078944704206
+        },
+        {
+          "player": "Lyanco",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2021",
+          "fee": 7500000,
+          "fee_gap": 7.010299877061326,
+          "sport_gap": -0.12671339244921676
+        },
+        {
+          "player": "Moussa Sissoko",
+          "club": "Watford",
+          "big": 0,
+          "season": "2021",
+          "fee": 3500000,
+          "fee_gap": -49.5096909284851,
+          "sport_gap": 0.09718559730532395
+        },
+        {
+          "player": "Kurt Zouma",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2021",
+          "fee": 35000000,
+          "fee_gap": 28.75304163908683,
+          "sport_gap": 0.007784747583296614
+        },
+        {
+          "player": "Maxwel Cornet",
+          "club": "Burnley",
+          "big": 0,
+          "season": "2021",
+          "fee": 15000000,
+          "fee_gap": 4.891039526692508,
+          "sport_gap": 0.09095468098093562
+        },
+        {
+          "player": "Marc Cucurella",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2021",
+          "fee": 18000000,
+          "fee_gap": -24.956110993017187,
+          "sport_gap": 0.3522452174437989
+        },
+        {
+          "player": "Cristiano Ronaldo",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2021",
+          "fee": 17000000,
+          "fee_gap": 0.7698407435729918,
+          "sport_gap": 0.30632577582730214
+        },
+        {
+          "player": "Takehiro Tomiyasu",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2021",
+          "fee": 18600000,
+          "fee_gap": -12.324521463727473,
+          "sport_gap": 0.07628415485465201
+        },
+        {
+          "player": "Daniel James",
+          "club": "Leeds",
+          "big": 0,
+          "season": "2021",
+          "fee": 29100000,
+          "fee_gap": 47.91754631287581,
+          "sport_gap": -0.08537041805270995
+        },
+        {
+          "player": "Nayef Aguerd",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 35000000,
+          "fee_gap": 146.61845223747073,
+          "sport_gap": 0.057088633260296895
+        },
+        {
+          "player": "Armel Bella-Kotchap",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -24.989847131874512,
+          "sport_gap": 0.22194502587753373
+        },
+        {
+          "player": "Taiwo Awoniyi",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 20500000,
+          "fee_gap": 2.4126284651354934,
+          "sport_gap": 0.0412073664359891
+        },
+        {
+          "player": "Nick Pope",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2022",
+          "fee": 11500000,
+          "fee_gap": -48.97689021134376,
+          "sport_gap": -0.05652914247319085
+        },
+        {
+          "player": "Yves Bissouma",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2022",
+          "fee": 29200000,
+          "fee_gap": -17.318598335119038,
+          "sport_gap": -0.2919394536530353
+        },
+        {
+          "player": "Sven Botman",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2022",
+          "fee": 37000000,
+          "fee_gap": 5.738997774838766,
+          "sport_gap": 0.03504090717880981
+        },
+        {
+          "player": "Richarlison",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2022",
+          "fee": 58000000,
+          "fee_gap": -2.1986025262108457,
+          "sport_gap": -0.22535381939956523
+        },
+        {
+          "player": "Erling Haaland",
+          "club": "Man City",
+          "big": 1,
+          "season": "2022",
+          "fee": 60000000,
+          "fee_gap": -71.6270165277862,
+          "sport_gap": 0.26076727473733907
+        },
+        {
+          "player": "Gabriel Jesus",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2022",
+          "fee": 52200000,
+          "fee_gap": -20.146919472543537,
+          "sport_gap": 0.05535679480456768
+        },
+        {
+          "player": "Moussa Niakhaté",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 13800000,
+          "fee_gap": -22.673631294780698,
+          "sport_gap": -0.09418220303556701
+        },
+        {
+          "player": "Tyler Adams",
+          "club": "Leeds",
+          "big": 0,
+          "season": "2022",
+          "fee": 17000000,
+          "fee_gap": 3.0034787941257637,
+          "sport_gap": 0.3450838599380939
+        },
+        {
+          "player": "Aaron Hickey",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2022",
+          "fee": 14250000,
+          "fee_gap": -47.46208042209979,
+          "sport_gap": -0.1874304702770333
+        },
+        {
+          "player": "Cheick Doucouré",
+          "club": "Crystal Palace",
+          "big": 0,
+          "season": "2022",
+          "fee": 22600000,
+          "fee_gap": 2.8297759209953406,
+          "sport_gap": 0.1410852636128297
+        },
+        {
+          "player": "Nathan Collins",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2022",
+          "fee": 24300000,
+          "fee_gap": 11.37037512557968,
+          "sport_gap": -0.1407542665172512
+        },
+        {
+          "player": "Raheem Sterling",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 56200000,
+          "fee_gap": -15.95577514033833,
+          "sport_gap": -0.11988885947791506
+        },
+        {
+          "player": "Kalidou Koulibaly",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 41900000,
+          "fee_gap": 130.68870482008936,
+          "sport_gap": 0.1138713612594735
+        },
+        {
+          "player": "Oleksandr Zinchenko",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2022",
+          "fee": 35000000,
+          "fee_gap": 30.67307973796405,
+          "sport_gap": -0.06906893566187478
+        },
+        {
+          "player": "Sékou Mara",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2022",
+          "fee": 11500000,
+          "fee_gap": 37.34465050464372,
+          "sport_gap": -0.05668402671018846
+        },
+        {
+          "player": "Gianluca Scamacca",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 38600000,
+          "fee_gap": 37.66669923518361,
+          "sport_gap": -0.04038230096242845
+        },
+        {
+          "player": "Dwight McNeil",
+          "club": "Everton",
+          "big": 0,
+          "season": "2022",
+          "fee": 17000000,
+          "fee_gap": -47.92701238439193,
+          "sport_gap": 0.18004283978762103
+        },
+        {
+          "player": "Orel Mangala",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 13000000,
+          "fee_gap": -6.125431830007362,
+          "sport_gap": 0.017959920506083193
+        },
+        {
+          "player": "Marc Cucurella",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 65300000,
+          "fee_gap": 82.68118669830622,
+          "sport_gap": -0.10773267438794765
+        },
+        {
+          "player": "Gonçalo Guedes",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2022",
+          "fee": 32600000,
+          "fee_gap": -24.54441342866429,
+          "sport_gap": -0.04556084299321128
+        },
+        {
+          "player": "Amadou Onana",
+          "club": "Everton",
+          "big": 0,
+          "season": "2022",
+          "fee": 39870000,
+          "fee_gap": 153.29004166133507,
+          "sport_gap": 0.2291493525558579
+        },
+        {
+          "player": "Issa Diop",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2022",
+          "fee": 17800000,
+          "fee_gap": 43.07528375512431,
+          "sport_gap": 0.05709438619159801
+        },
+        {
+          "player": "Emmanuel Dennis",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 14800000,
+          "fee_gap": -28.759296724196513,
+          "sport_gap": -0.1550057709953565
+        },
+        {
+          "player": "Remo Freuler",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 8300000,
+          "fee_gap": -26.93186570623589,
+          "sport_gap": -0.06338898002599347
+        },
+        {
+          "player": "Pervis Estupiñán",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2022",
+          "fee": 17800000,
+          "fee_gap": -22.1437108199897,
+          "sport_gap": 0.026183336393446055
+        },
+        {
+          "player": "Thilo Kehrer",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -33.770418681799505,
+          "sport_gap": -0.12211667842091511
+        },
+        {
+          "player": "Casemiro",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2022",
+          "fee": 70650000,
+          "fee_gap": 143.1808552908699,
+          "sport_gap": 0.2219045904603929
+        },
+        {
+          "player": "Alexander Isak",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2022",
+          "fee": 77500000,
+          "fee_gap": 145.03458001865204,
+          "sport_gap": 0.23688981102777085
+        },
+        {
+          "player": "Neal Maupay",
+          "club": "Everton",
+          "big": 0,
+          "season": "2022",
+          "fee": 11800000,
+          "fee_gap": -47.9027635173443,
+          "sport_gap": -0.24281328676651093
+        },
+        {
+          "player": "Lucas Paquetá",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 42950000,
+          "fee_gap": 33.484237737709144,
+          "sport_gap": 0.029558883780439693
+        },
+        {
+          "player": "Leander Dendoncker",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2022",
+          "fee": 15000000,
+          "fee_gap": -31.01020849638237,
+          "sport_gap": -0.061893744572276255
+        },
+        {
+          "player": "Pierre-Emerick Aubameyang",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -12.37830220292602,
+          "sport_gap": -0.42784734285024406
+        },
+        {
+          "player": "Duje Caleta-Car",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2022",
+          "fee": 8000000,
+          "fee_gap": -51.5463519863488,
+          "sport_gap": 0.05509737541699522
+        },
+        {
+          "player": "Manuel Akanji",
+          "club": "Man City",
+          "big": 1,
+          "season": "2022",
+          "fee": 20000000,
+          "fee_gap": -21.552570954511545,
+          "sport_gap": 0.006125329327002049
+        },
+        {
+          "player": "Wout Faes",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2022",
+          "fee": 17000000,
+          "fee_gap": 16.465330815332614,
+          "sport_gap": 0.09018594968642457
+        },
+        {
+          "player": "Alexis Mac Allister",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 42000000,
+          "fee_gap": -41.37800567840327,
+          "sport_gap": 0.019424217240196384
+        },
+        {
+          "player": "James Maddison",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 46300000,
+          "fee_gap": -30.045181064788185,
+          "sport_gap": 0.4078083170343305
+        },
+        {
+          "player": "Mark Flekken",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2023",
+          "fee": 13000000,
+          "fee_gap": -2.870678868244652,
+          "sport_gap": 0.16125767349164288
+        },
+        {
+          "player": "Nicolas Jackson",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 37000000,
+          "fee_gap": -23.70859412578443,
+          "sport_gap": -0.05832055815554149
+        },
+        {
+          "player": "Guglielmo Vicario",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 18500000,
+          "fee_gap": -30.535647917966664,
+          "sport_gap": -0.06785897161102827
+        },
+        {
+          "player": "Kai Havertz",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2023",
+          "fee": 75000000,
+          "fee_gap": 17.47006523377112,
+          "sport_gap": 0.18695884673343777
+        },
+        {
+          "player": "Mateo Kovacic",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 29100000,
+          "fee_gap": -6.083117332159627,
+          "sport_gap": 0.031117003173900315
+        },
+        {
+          "player": "Dominik Szoboszlai",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 70000000,
+          "fee_gap": 6.619668229081231,
+          "sport_gap": 0.011218662688857961
+        },
+        {
+          "player": "Nathan Collins",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2023",
+          "fee": 26850000,
+          "fee_gap": -16.82571167566007,
+          "sport_gap": -0.12139088099196815
+        },
+        {
+          "player": "Mason Mount",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 67700000,
+          "fee_gap": 9.482500160982124,
+          "sport_gap": -0.4152179005792753
+        },
+        {
+          "player": "Pau Torres",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2023",
+          "fee": 33000000,
+          "fee_gap": -32.81930972301692,
+          "sport_gap": -0.3021784356633521
+        },
+        {
+          "player": "Declan Rice",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2023",
+          "fee": 116600000,
+          "fee_gap": 29.34995477689722,
+          "sport_gap": 0.2910241343790023
+        },
+        {
+          "player": "André Onana",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 50200000,
+          "fee_gap": 35.221734691642496,
+          "sport_gap": 0.13921012410007538
+        },
+        {
+          "player": "Moussa Diaby",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2023",
+          "fee": 55000000,
+          "fee_gap": 0.3784382060291054,
+          "sport_gap": -0.08838898683763485
+        },
+        {
+          "player": "Harvey Barnes",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2023",
+          "fee": 44000000,
+          "fee_gap": 21.603601669110816,
+          "sport_gap": 0.0701128007930727
+        },
+        {
+          "player": "Raúl Jiménez",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2023",
+          "fee": 6400000,
+          "fee_gap": 23.48074925061108,
+          "sport_gap": -0.009048011715217186
+        },
+        {
+          "player": "Igor Julio",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2023",
+          "fee": 16500000,
+          "fee_gap": 52.75590962953811,
+          "sport_gap": -0.05117770320840087
+        },
+        {
+          "player": "Axel Disasi",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 45000000,
+          "fee_gap": 54.06189557704374,
+          "sport_gap": -0.21215753720428054
+        },
+        {
+          "player": "Josko Gvardiol",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 90000000,
+          "fee_gap": 41.89700329386517,
+          "sport_gap": 0.41697807079455096
+        },
+        {
+          "player": "Robert Sánchez",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 23000000,
+          "fee_gap": -43.27843116207068,
+          "sport_gap": 0.07040558873519309
+        },
+        {
+          "player": "Rasmus Højlund",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 79800000,
+          "fee_gap": 82.0867243403342,
+          "sport_gap": -0.0540444500199424
+        },
+        {
+          "player": "Micky van de Ven",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 40000000,
+          "fee_gap": 22.279563793866895,
+          "sport_gap": 0.07037033982613305
+        },
+        {
+          "player": "Wilson Odobert",
+          "club": "Burnley",
+          "big": 0,
+          "season": "2023",
+          "fee": 12000000,
+          "fee_gap": -33.16463423213861,
+          "sport_gap": 0.12041420192125685
+        },
+        {
+          "player": "Moisés Caicedo",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 116000000,
+          "fee_gap": 22.063955719852864,
+          "sport_gap": -0.004030284732374767
+        },
+        {
+          "player": "James Ward-Prowse",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2023",
+          "fee": 34800000,
+          "fee_gap": -4.334466379383827,
+          "sport_gap": 0.24106758682813556
+        },
+        {
+          "player": "Wataru Endo",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 20000000,
+          "fee_gap": 321.86719968703926,
+          "sport_gap": -0.07948646906193346
+        },
+        {
+          "player": "Konstantinos Mavropanos",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2023",
+          "fee": 20000000,
+          "fee_gap": -11.359953195449481,
+          "sport_gap": -0.27608963845824164
+        },
+        {
+          "player": "Jérémy Doku",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 60000000,
+          "fee_gap": 27.4513268033522,
+          "sport_gap": 0.3987449030592414
+        },
+        {
+          "player": "Beto",
+          "club": "Everton",
+          "big": 0,
+          "season": "2023",
+          "fee": 25000000,
+          "fee_gap": -2.3456696474933656,
+          "sport_gap": -0.12627679757145582
+        },
+        {
+          "player": "Timothy Castagne",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2023",
+          "fee": 13000000,
+          "fee_gap": -52.83507795453423,
+          "sport_gap": -0.16526696733316104
+        },
+        {
+          "player": "Carlos Baleba",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2023",
+          "fee": 27000000,
+          "fee_gap": 210.14732959553203,
+          "sport_gap": -0.0783286982909086
+        },
+        {
+          "player": "Brennan Johnson",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 55000000,
+          "fee_gap": 18.474470335419316,
+          "sport_gap": -0.022743526592497787
+        },
+        {
+          "player": "Jean-Ricner Bellegarde",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2023",
+          "fee": 15000000,
+          "fee_gap": 16.8836211981166,
+          "sport_gap": -0.32906458934406846
+        },
+        {
+          "player": "Matheus Nunes",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 62000000,
+          "fee_gap": 50.4346670501079,
+          "sport_gap": -0.30550848433916666
+        },
+        {
+          "player": "Alex Iwobi",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2023",
+          "fee": 25700000,
+          "fee_gap": -28.45996843688356,
+          "sport_gap": 0.016261085722527824
+        },
+        {
+          "player": "Ryan Gravenberch",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 40000000,
+          "fee_gap": 25.001939174017373,
+          "sport_gap": -0.0646483410432177
+        },
+        {
+          "player": "Nicolás Domínguez",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2023",
+          "fee": 6650000,
+          "fee_gap": -73.63343658522057,
+          "sport_gap": -0.04239348467701998
+        }
+      ]
+    },
+    "minutes": {
+      "n": 183,
+      "fee_mae": 0.36941228691598277,
+      "fee_r2": 0.6196982987730905,
+      "sport_mae": 21.58797443022941,
+      "sport_r2": 0.05449058070478685,
+      "groups": [
+        {
+          "big": 1,
+          "n": 68,
+          "rho": 0.14829942359812193,
+          "lo": -0.19236859849047483,
+          "hi": 0.4335928809788654
+        },
+        {
+          "big": 0,
+          "n": 115,
+          "rho": 0.02498224571924564,
+          "lo": -0.12796311221394213,
+          "hi": 0.15858583664028122
+        }
+      ],
+      "examples": [],
+      "points": [
+        {
+          "player": "Lukasz Fabianski",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 8000000,
+          "fee_gap": -11.38855736133496,
+          "sport_gap": 13.08987915511652
+        },
+        {
+          "player": "Jonny Evans",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2018",
+          "fee": 4000000,
+          "fee_gap": -69.01654931476465,
+          "sport_gap": 9.79390228354712
+        },
+        {
+          "player": "Issa Diop",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 25000000,
+          "fee_gap": -21.518552173661785,
+          "sport_gap": 30.37124360389172
+        },
+        {
+          "player": "Marc Navarro",
+          "club": "Watford",
+          "big": 0,
+          "season": "2018",
+          "fee": 2000000,
+          "fee_gap": -53.11409723121285,
+          "sport_gap": -30.02333783287824
+        },
+        {
+          "player": "Fabinho",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 45000000,
+          "fee_gap": -17.549261046994307,
+          "sport_gap": -9.805595024050099
+        },
+        {
+          "player": "Bernd Leno",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2018",
+          "fee": 25000000,
+          "fee_gap": 9.98816663042558,
+          "sport_gap": -5.177357748476595
+        },
+        {
+          "player": "Naby Keïta",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 60000000,
+          "fee_gap": -6.544665331342355,
+          "sport_gap": -15.59560919747917
+        },
+        {
+          "player": "Sokratis Papastathopoulos",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2018",
+          "fee": 16000000,
+          "fee_gap": 5.948608880378778,
+          "sport_gap": 23.81784355521411
+        },
+        {
+          "player": "Adam Masina",
+          "club": "Watford",
+          "big": 0,
+          "season": "2018",
+          "fee": 5000000,
+          "fee_gap": -46.767283974916346,
+          "sport_gap": -13.337459200256685
+        },
+        {
+          "player": "Bernardo",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2018",
+          "fee": 10000000,
+          "fee_gap": 0.8639121924945389,
+          "sport_gap": 10.397660980490492
+        },
+        {
+          "player": "Riyad Mahrez",
+          "club": "Man City",
+          "big": 1,
+          "season": "2018",
+          "fee": 67800000,
+          "fee_gap": 45.488762004426064,
+          "sport_gap": -20.144823827936264
+        },
+        {
+          "player": "Lucas Torreira",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2018",
+          "fee": 28650000,
+          "fee_gap": -29.640489264766977,
+          "sport_gap": 19.52757574464775
+        },
+        {
+          "player": "Andriy Yarmolenko",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 20000000,
+          "fee_gap": 13.27940341841241,
+          "sport_gap": -28.757994084177483
+        },
+        {
+          "player": "Xherdan Shaqiri",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 14700000,
+          "fee_gap": -48.19964468980267,
+          "sport_gap": -26.045822174730812
+        },
+        {
+          "player": "Jannik Vestergaard",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2018",
+          "fee": 25000000,
+          "fee_gap": 40.29892578674839,
+          "sport_gap": -0.7306038675994202
+        },
+        {
+          "player": "Jorginho",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2018",
+          "fee": 57000000,
+          "fee_gap": 53.216602254697,
+          "sport_gap": 47.00455377078898
+        },
+        {
+          "player": "Felipe Anderson",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2018",
+          "fee": 38000000,
+          "fee_gap": 12.886547708031776,
+          "sport_gap": 38.55035303119327
+        },
+        {
+          "player": "Yves Bissouma",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2018",
+          "fee": 16800000,
+          "fee_gap": 1.7564835110977988,
+          "sport_gap": -8.982050216612897
+        },
+        {
+          "player": "Alisson",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2018",
+          "fee": 72500000,
+          "fee_gap": -17.09567196630286,
+          "sport_gap": -3.4740381249287964
+        },
+        {
+          "player": "Richarlison",
+          "club": "Everton",
+          "big": 0,
+          "season": "2018",
+          "fee": 39200000,
+          "fee_gap": -15.253577320710091,
+          "sport_gap": 23.769881475308303
+        },
+        {
+          "player": "João Moutinho",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2018",
+          "fee": 5600000,
+          "fee_gap": -43.66688648781803,
+          "sport_gap": 29.84537925242625
+        },
+        {
+          "player": "Diego Rico",
+          "club": "Bournemouth",
+          "big": 0,
+          "season": "2018",
+          "fee": 15000000,
+          "fee_gap": 128.83277073192792,
+          "sport_gap": -31.716803797853522
+        },
+        {
+          "player": "Fabian Schär",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2018",
+          "fee": 4000000,
+          "fee_gap": -29.877331313600276,
+          "sport_gap": 14.451532798711462
+        },
+        {
+          "player": "Yoshinori Muto",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2018",
+          "fee": 10700000,
+          "fee_gap": 23.15439801958446,
+          "sport_gap": -22.356942967979
+        },
+        {
+          "player": "Cheikhou Kouyaté",
+          "club": "Crystal Palace",
+          "big": 0,
+          "season": "2018",
+          "fee": 10700000,
+          "fee_gap": -7.995530561636327,
+          "sport_gap": 6.849560563618141
+        },
+        {
+          "player": "Rachid Ghezzal",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2018",
+          "fee": 14000000,
+          "fee_gap": 124.52488990858754,
+          "sport_gap": -14.183708229101654
+        },
+        {
+          "player": "Jefferson Lerma",
+          "club": "Bournemouth",
+          "big": 0,
+          "season": "2018",
+          "fee": 30500000,
+          "fee_gap": 500.5606990125278,
+          "sport_gap": 32.55762094804389
+        },
+        {
+          "player": "Kepa Arrizabalaga",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2018",
+          "fee": 80000000,
+          "fee_gap": 120.88440065555422,
+          "sport_gap": 5.809842836140362
+        },
+        {
+          "player": "Çağlar Söyüncü",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2018",
+          "fee": 21100000,
+          "fee_gap": 4.7413901907401,
+          "sport_gap": -42.304252418122275
+        },
+        {
+          "player": "Martín Montoya",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2018",
+          "fee": 7000000,
+          "fee_gap": -38.574051274589465,
+          "sport_gap": 8.80592359296788
+        },
+        {
+          "player": "Frank Anguissa",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2018",
+          "fee": 24850000,
+          "fee_gap": 6.211858294672598,
+          "sport_gap": -15.746118493421292
+        },
+        {
+          "player": "Matt Targett",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2019",
+          "fee": 15500000,
+          "fee_gap": 17.642144646118354,
+          "sport_gap": 19.415926886028217
+        },
+        {
+          "player": "Aaron Wan-Bissaka",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2019",
+          "fee": 55000000,
+          "fee_gap": 15.537130562160979,
+          "sport_gap": 34.43885267285826
+        },
+        {
+          "player": "Pablo Fornals",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2019",
+          "fee": 28000000,
+          "fee_gap": -13.113813154282333,
+          "sport_gap": 8.206281137399003
+        },
+        {
+          "player": "Tanguy Ndombélé",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2019",
+          "fee": 62000000,
+          "fee_gap": 10.454728787955801,
+          "sport_gap": -27.35771800895464
+        },
+        {
+          "player": "Ayoze Pérez",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2019",
+          "fee": 33400000,
+          "fee_gap": 41.77800751371809,
+          "sport_gap": 13.70623326297315
+        },
+        {
+          "player": "Rodri",
+          "club": "Man City",
+          "big": 1,
+          "season": "2019",
+          "fee": 70000000,
+          "fee_gap": -30.09303278623526,
+          "sport_gap": 9.322428604023372
+        },
+        {
+          "player": "Björn Engels",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2019",
+          "fee": 8000000,
+          "fee_gap": -20.984494177397657,
+          "sport_gap": -7.907398166156035
+        },
+        {
+          "player": "Sébastien Haller",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2019",
+          "fee": 50000000,
+          "fee_gap": 2.99334799977363,
+          "sport_gap": 15.694390042339165
+        },
+        {
+          "player": "Lys Mousset",
+          "club": "Sheff Utd",
+          "big": 0,
+          "season": "2019",
+          "fee": 11100000,
+          "fee_gap": 68.64742988719239,
+          "sport_gap": 5.709098305381932
+        },
+        {
+          "player": "Joelinton",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2019",
+          "fee": 43500000,
+          "fee_gap": 28.733967379418203,
+          "sport_gap": 32.252399595304624
+        },
+        {
+          "player": "Philip Billing",
+          "club": "Bournemouth",
+          "big": 0,
+          "season": "2019",
+          "fee": 16500000,
+          "fee_gap": -6.389612774054563,
+          "sport_gap": 26.77928046721916
+        },
+        {
+          "player": "Patrick Cutrone",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2019",
+          "fee": 18000000,
+          "fee_gap": -38.07921979114216,
+          "sport_gap": -31.45265589528775
+        },
+        {
+          "player": "Nicolas Pépé",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2019",
+          "fee": 80000000,
+          "fee_gap": 18.21567343891059,
+          "sport_gap": 3.266644407039152
+        },
+        {
+          "player": "Tom Heaton",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2019",
+          "fee": 8800000,
+          "fee_gap": 112.06884992949271,
+          "sport_gap": -28.10915178925785
+        },
+        {
+          "player": "Jean-Philippe Gbamin",
+          "club": "Everton",
+          "big": 0,
+          "season": "2019",
+          "fee": 25000000,
+          "fee_gap": 19.313807556829605,
+          "sport_gap": -40.077783940239776
+        },
+        {
+          "player": "Allan Saint-Maximin",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2019",
+          "fee": 18000000,
+          "fee_gap": -45.810845187452756,
+          "sport_gap": 3.8891339902688173
+        },
+        {
+          "player": "Moise Kean",
+          "club": "Everton",
+          "big": 0,
+          "season": "2019",
+          "fee": 27500000,
+          "fee_gap": -54.76043099868948,
+          "sport_gap": -20.39669781820484
+        },
+        {
+          "player": "Harry Maguire",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2019",
+          "fee": 87000000,
+          "fee_gap": 103.90112433355499,
+          "sport_gap": 47.39402199752276
+        },
+        {
+          "player": "João Cancelo",
+          "club": "Man City",
+          "big": 1,
+          "season": "2019",
+          "fee": 65000000,
+          "fee_gap": 67.73072176685585,
+          "sport_gap": -10.12563451064365
+        },
+        {
+          "player": "Alex Iwobi",
+          "club": "Everton",
+          "big": 0,
+          "season": "2019",
+          "fee": 30400000,
+          "fee_gap": -1.0924875917862187,
+          "sport_gap": 3.6227996517719703
+        },
+        {
+          "player": "Ismaïla Sarr",
+          "club": "Watford",
+          "big": 0,
+          "season": "2019",
+          "fee": 30000000,
+          "fee_gap": -36.939669390699045,
+          "sport_gap": 5.993231095062022
+        },
+        {
+          "player": "Emil Krafth",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2019",
+          "fee": 5400000,
+          "fee_gap": 18.538311793501794,
+          "sport_gap": 4.315659735531476
+        },
+        {
+          "player": "Ryan Sessegnon",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2019",
+          "fee": 27000000,
+          "fee_gap": -50.32470892486428,
+          "sport_gap": -36.24297341186549
+        },
+        {
+          "player": "Dennis Praet",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2019",
+          "fee": 19200000,
+          "fee_gap": -14.542206124941753,
+          "sport_gap": -21.912991171440545
+        },
+        {
+          "player": "Timo Werner",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2020",
+          "fee": 53000000,
+          "fee_gap": -29.834647360528756,
+          "sport_gap": 8.985096176849936
+        },
+        {
+          "player": "Ferran Torres",
+          "club": "Man City",
+          "big": 1,
+          "season": "2020",
+          "fee": 33500000,
+          "fee_gap": -46.94761226433377,
+          "sport_gap": -19.433130711291874
+        },
+        {
+          "player": "Nathan Aké",
+          "club": "Man City",
+          "big": 1,
+          "season": "2020",
+          "fee": 45300000,
+          "fee_gap": 60.00573261559684,
+          "sport_gap": -47.97949214851784
+        },
+        {
+          "player": "Pierre-Emile Højbjerg",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2020",
+          "fee": 16600000,
+          "fee_gap": -39.01809827206014,
+          "sport_gap": 38.572758492899666
+        },
+        {
+          "player": "Mohammed Salisu",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2020",
+          "fee": 12000000,
+          "fee_gap": -49.954126250405864,
+          "sport_gap": -44.09645025211526
+        },
+        {
+          "player": "Robin Koch",
+          "club": "Leeds",
+          "big": 0,
+          "season": "2020",
+          "fee": 13000000,
+          "fee_gap": -34.55004571041538,
+          "sport_gap": -22.06988429198428
+        },
+        {
+          "player": "Gabriel",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2020",
+          "fee": 26000000,
+          "fee_gap": -14.349895274209675,
+          "sport_gap": -4.465648255122403
+        },
+        {
+          "player": "Timothy Castagne",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2020",
+          "fee": 20900000,
+          "fee_gap": 26.602932198021538,
+          "sport_gap": 7.745450336723884
+        },
+        {
+          "player": "Allan",
+          "club": "Everton",
+          "big": 0,
+          "season": "2020",
+          "fee": 24600000,
+          "fee_gap": 76.0516078077619,
+          "sport_gap": 12.72789947130886
+        },
+        {
+          "player": "Callum Wilson",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2020",
+          "fee": 22250000,
+          "fee_gap": 34.358597402928716,
+          "sport_gap": 9.54973131892546
+        },
+        {
+          "player": "Nélson Semedo",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2020",
+          "fee": 32000000,
+          "fee_gap": 6.0604570728919995,
+          "sport_gap": 33.31005803717964
+        },
+        {
+          "player": "Wesley Fofana",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2020",
+          "fee": 35000000,
+          "fee_gap": 110.33031032448537,
+          "sport_gap": 6.847912646400857
+        },
+        {
+          "player": "Ben Godfrey",
+          "club": "Everton",
+          "big": 0,
+          "season": "2020",
+          "fee": 27500000,
+          "fee_gap": 25.223613621971403,
+          "sport_gap": 24.32116547550524
+        },
+        {
+          "player": "Imrân Louza",
+          "club": "Watford",
+          "big": 0,
+          "season": "2021",
+          "fee": 10000000,
+          "fee_gap": -31.211912686301023,
+          "sport_gap": -8.613388844776011
+        },
+        {
+          "player": "Milot Rashica",
+          "club": "Norwich",
+          "big": 0,
+          "season": "2021",
+          "fee": 11000000,
+          "fee_gap": 11.358863277443639,
+          "sport_gap": 30.72699607126873
+        },
+        {
+          "player": "Ibrahima Konaté",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2021",
+          "fee": 40000000,
+          "fee_gap": 72.66068778823693,
+          "sport_gap": -19.79848060560989
+        },
+        {
+          "player": "Boubakary Soumaré",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2021",
+          "fee": 20000000,
+          "fee_gap": -39.62204823404229,
+          "sport_gap": -40.62916373279052
+        },
+        {
+          "player": "Romain Perraud",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2021",
+          "fee": 12000000,
+          "fee_gap": -5.809392957527966,
+          "sport_gap": -3.289154144775516
+        },
+        {
+          "player": "Pierre Lees-Melou",
+          "club": "Norwich",
+          "big": 0,
+          "season": "2021",
+          "fee": 3900000,
+          "fee_gap": -53.68229314530397,
+          "sport_gap": 17.064625755546246
+        },
+        {
+          "player": "Jadon Sancho",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2021",
+          "fee": 85000000,
+          "fee_gap": -29.334487042328846,
+          "sport_gap": -10.178821229145157
+        },
+        {
+          "player": "Ben White",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2021",
+          "fee": 58500000,
+          "fee_gap": 115.59192523579927,
+          "sport_gap": 25.493811082674362
+        },
+        {
+          "player": "Leon Bailey",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2021",
+          "fee": 32000000,
+          "fee_gap": -4.97798228146128,
+          "sport_gap": -34.38773408597662
+        },
+        {
+          "player": "Danny Ings",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2021",
+          "fee": 29400000,
+          "fee_gap": 58.69119307660527,
+          "sport_gap": 2.8554705386079107
+        },
+        {
+          "player": "Jack Grealish",
+          "club": "Man City",
+          "big": 1,
+          "season": "2021",
+          "fee": 117500000,
+          "fee_gap": 38.19282491556946,
+          "sport_gap": -16.015248088876305
+        },
+        {
+          "player": "Josh Sargent",
+          "club": "Norwich",
+          "big": 0,
+          "season": "2021",
+          "fee": 9500000,
+          "fee_gap": -28.557245742791302,
+          "sport_gap": 12.08561977567367
+        },
+        {
+          "player": "Yoane Wissa",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2021",
+          "fee": 10000000,
+          "fee_gap": -25.11709653114086,
+          "sport_gap": -15.083764618162697
+        },
+        {
+          "player": "Romelu Lukaku",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2021",
+          "fee": 113000000,
+          "fee_gap": 127.83398430927645,
+          "sport_gap": -13.943745813544396
+        },
+        {
+          "player": "Jannik Vestergaard",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2021",
+          "fee": 17600000,
+          "fee_gap": 11.460447598338298,
+          "sport_gap": -43.64795200546925
+        },
+        {
+          "player": "Raphaël Varane",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2021",
+          "fee": 40000000,
+          "fee_gap": -18.88270320032155,
+          "sport_gap": -14.08008603208414
+        },
+        {
+          "player": "Aaron Ramsdale",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2021",
+          "fee": 28000000,
+          "fee_gap": -3.102576987279254,
+          "sport_gap": 2.066078408072599
+        },
+        {
+          "player": "Lyanco",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2021",
+          "fee": 7500000,
+          "fee_gap": 13.858266537983857,
+          "sport_gap": -17.486459308360537
+        },
+        {
+          "player": "Moussa Sissoko",
+          "club": "Watford",
+          "big": 0,
+          "season": "2021",
+          "fee": 3500000,
+          "fee_gap": -51.15038735576935,
+          "sport_gap": 56.72292037553585
+        },
+        {
+          "player": "Kurt Zouma",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2021",
+          "fee": 35000000,
+          "fee_gap": 24.028885038693367,
+          "sport_gap": -1.003104792244244
+        },
+        {
+          "player": "Maxwel Cornet",
+          "club": "Burnley",
+          "big": 0,
+          "season": "2021",
+          "fee": 15000000,
+          "fee_gap": 1.9453445268658391,
+          "sport_gap": 5.683282652786033
+        },
+        {
+          "player": "Marc Cucurella",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2021",
+          "fee": 18000000,
+          "fee_gap": -18.76902365926103,
+          "sport_gap": 46.38414743365047
+        },
+        {
+          "player": "Cristiano Ronaldo",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2021",
+          "fee": 17000000,
+          "fee_gap": -5.932581931658096,
+          "sport_gap": 21.939934008468718
+        },
+        {
+          "player": "Takehiro Tomiyasu",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2021",
+          "fee": 18600000,
+          "fee_gap": -13.867150283098075,
+          "sport_gap": 5.833777643813107
+        },
+        {
+          "player": "Daniel James",
+          "club": "Leeds",
+          "big": 0,
+          "season": "2021",
+          "fee": 29100000,
+          "fee_gap": 49.17955171681344,
+          "sport_gap": 28.66984887611533
+        },
+        {
+          "player": "Nayef Aguerd",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 35000000,
+          "fee_gap": 144.71502522608438,
+          "sport_gap": -6.13919273436818
+        },
+        {
+          "player": "Armel Bella-Kotchap",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -20.95988164944621,
+          "sport_gap": 23.65393372577744
+        },
+        {
+          "player": "Taiwo Awoniyi",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 20500000,
+          "fee_gap": 2.376360413336418,
+          "sport_gap": 11.681143022630831
+        },
+        {
+          "player": "Diego Carlos",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2022",
+          "fee": 31000000,
+          "fee_gap": -4.763531600622528,
+          "sport_gap": -55.78725128793868
+        },
+        {
+          "player": "Nick Pope",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2022",
+          "fee": 11500000,
+          "fee_gap": -47.42495058281306,
+          "sport_gap": -1.2956743520231981
+        },
+        {
+          "player": "Yves Bissouma",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2022",
+          "fee": 29200000,
+          "fee_gap": -21.523435585802943,
+          "sport_gap": -24.425523615650736
+        },
+        {
+          "player": "Sven Botman",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2022",
+          "fee": 37000000,
+          "fee_gap": -0.13615531877711323,
+          "sport_gap": 39.25388439342962
+        },
+        {
+          "player": "Richarlison",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2022",
+          "fee": 58000000,
+          "fee_gap": 2.110682598046613,
+          "sport_gap": -15.956219154738836
+        },
+        {
+          "player": "Erling Haaland",
+          "club": "Man City",
+          "big": 1,
+          "season": "2022",
+          "fee": 60000000,
+          "fee_gap": -71.75748150438143,
+          "sport_gap": 26.373770078058612
+        },
+        {
+          "player": "Giulian Biancone",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 10000000,
+          "fee_gap": 20.883775118570956,
+          "sport_gap": -49.184351555521644
+        },
+        {
+          "player": "Kalvin Phillips",
+          "club": "Man City",
+          "big": 1,
+          "season": "2022",
+          "fee": 49000000,
+          "fee_gap": 36.04349370203537,
+          "sport_gap": -44.605929067554754
+        },
+        {
+          "player": "Gabriel Jesus",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2022",
+          "fee": 52200000,
+          "fee_gap": -18.74621141921699,
+          "sport_gap": 11.511918065302375
+        },
+        {
+          "player": "Moussa Niakhaté",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 13800000,
+          "fee_gap": -14.150373138616407,
+          "sport_gap": -6.106405570257877
+        },
+        {
+          "player": "Tyler Adams",
+          "club": "Leeds",
+          "big": 0,
+          "season": "2022",
+          "fee": 17000000,
+          "fee_gap": 5.66331865696296,
+          "sport_gap": 29.12019104669227
+        },
+        {
+          "player": "Aaron Hickey",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2022",
+          "fee": 14250000,
+          "fee_gap": -43.30664739159928,
+          "sport_gap": 12.342211593472257
+        },
+        {
+          "player": "Cheick Doucouré",
+          "club": "Crystal Palace",
+          "big": 0,
+          "season": "2022",
+          "fee": 22600000,
+          "fee_gap": -3.288354390796732,
+          "sport_gap": 23.153412296867423
+        },
+        {
+          "player": "Nathan Collins",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2022",
+          "fee": 24300000,
+          "fee_gap": 1.913567674265391,
+          "sport_gap": 0.8893985670444806
+        },
+        {
+          "player": "Raheem Sterling",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 56200000,
+          "fee_gap": -8.227719321124699,
+          "sport_gap": 5.930207034424278
+        },
+        {
+          "player": "Kalidou Koulibaly",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 41900000,
+          "fee_gap": 129.24263979864114,
+          "sport_gap": 7.1667587047813015
+        },
+        {
+          "player": "Oleksandr Zinchenko",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2022",
+          "fee": 35000000,
+          "fee_gap": 32.13160146377022,
+          "sport_gap": 15.83314924513654
+        },
+        {
+          "player": "Sékou Mara",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2022",
+          "fee": 11500000,
+          "fee_gap": 44.35427141455691,
+          "sport_gap": -24.95731097278397
+        },
+        {
+          "player": "Gianluca Scamacca",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 38600000,
+          "fee_gap": 35.3341021701735,
+          "sport_gap": -17.748290863196285
+        },
+        {
+          "player": "Kevin Mbabu",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2022",
+          "fee": 5500000,
+          "fee_gap": -36.552652855953724,
+          "sport_gap": -32.31398456035751
+        },
+        {
+          "player": "Dwight McNeil",
+          "club": "Everton",
+          "big": 0,
+          "season": "2022",
+          "fee": 17000000,
+          "fee_gap": -48.300167552651914,
+          "sport_gap": 27.849615832133516
+        },
+        {
+          "player": "Orel Mangala",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 13000000,
+          "fee_gap": -4.965990937590013,
+          "sport_gap": 8.427673323792959
+        },
+        {
+          "player": "Marc Cucurella",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 65300000,
+          "fee_gap": 81.5866130146103,
+          "sport_gap": -7.728090607489371
+        },
+        {
+          "player": "Maxwel Cornet",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 20700000,
+          "fee_gap": 14.800110299553786,
+          "sport_gap": -34.20133918492625
+        },
+        {
+          "player": "Gonçalo Guedes",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2022",
+          "fee": 32600000,
+          "fee_gap": -22.676906205787468,
+          "sport_gap": -32.10530247120785
+        },
+        {
+          "player": "Amadou Onana",
+          "club": "Everton",
+          "big": 0,
+          "season": "2022",
+          "fee": 39870000,
+          "fee_gap": 155.5451793645775,
+          "sport_gap": 31.82108667369843
+        },
+        {
+          "player": "Issa Diop",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2022",
+          "fee": 17800000,
+          "fee_gap": 55.58665775845066,
+          "sport_gap": 14.909863474936472
+        },
+        {
+          "player": "Emmanuel Dennis",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 14800000,
+          "fee_gap": -25.985227545985634,
+          "sport_gap": -17.591524051221633
+        },
+        {
+          "player": "Remo Freuler",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2022",
+          "fee": 8300000,
+          "fee_gap": -26.636914427512615,
+          "sport_gap": 26.071708657310253
+        },
+        {
+          "player": "Pervis Estupiñán",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2022",
+          "fee": 17800000,
+          "fee_gap": -10.253740801694887,
+          "sport_gap": 36.87732492204117
+        },
+        {
+          "player": "Thilo Kehrer",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -35.30443896296467,
+          "sport_gap": 28.418556011161186
+        },
+        {
+          "player": "Casemiro",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2022",
+          "fee": 70650000,
+          "fee_gap": 140.65570276748878,
+          "sport_gap": 14.046866141799882
+        },
+        {
+          "player": "Alexander Isak",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2022",
+          "fee": 77500000,
+          "fee_gap": 161.09588471848502,
+          "sport_gap": 8.130881833687539
+        },
+        {
+          "player": "Neal Maupay",
+          "club": "Everton",
+          "big": 0,
+          "season": "2022",
+          "fee": 11800000,
+          "fee_gap": -44.78569051632723,
+          "sport_gap": -6.196021297673127
+        },
+        {
+          "player": "Lucas Paquetá",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2022",
+          "fee": 42950000,
+          "fee_gap": 19.720287275935583,
+          "sport_gap": 15.493601350642585
+        },
+        {
+          "player": "Sasa Kalajdzic",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2022",
+          "fee": 18000000,
+          "fee_gap": -29.369461653132372,
+          "sport_gap": -45.009022324781235
+        },
+        {
+          "player": "Leander Dendoncker",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2022",
+          "fee": 15000000,
+          "fee_gap": -30.480647803066663,
+          "sport_gap": -25.666202809305837
+        },
+        {
+          "player": "Pierre-Emerick Aubameyang",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2022",
+          "fee": 12000000,
+          "fee_gap": -7.797512796905502,
+          "sport_gap": -23.90618332814659
+        },
+        {
+          "player": "Duje Caleta-Car",
+          "club": "Southampton",
+          "big": 0,
+          "season": "2022",
+          "fee": 8000000,
+          "fee_gap": -53.74595565771065,
+          "sport_gap": -23.092675258019668
+        },
+        {
+          "player": "Manuel Akanji",
+          "club": "Man City",
+          "big": 1,
+          "season": "2022",
+          "fee": 20000000,
+          "fee_gap": -10.46824845076103,
+          "sport_gap": 41.580273317653564
+        },
+        {
+          "player": "Wout Faes",
+          "club": "Leicester",
+          "big": 0,
+          "season": "2022",
+          "fee": 17000000,
+          "fee_gap": 17.534278111147678,
+          "sport_gap": 53.08260740606006
+        },
+        {
+          "player": "Alexis Mac Allister",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 42000000,
+          "fee_gap": -42.31316348841181,
+          "sport_gap": 5.002868262743291
+        },
+        {
+          "player": "James Maddison",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 46300000,
+          "fee_gap": -31.484457828456474,
+          "sport_gap": -0.12812674673436675
+        },
+        {
+          "player": "Mark Flekken",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2023",
+          "fee": 13000000,
+          "fee_gap": 0.5836006343424208,
+          "sport_gap": 21.7847837009204
+        },
+        {
+          "player": "Nicolas Jackson",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 37000000,
+          "fee_gap": -27.868666699789067,
+          "sport_gap": 40.322654282072456
+        },
+        {
+          "player": "Guglielmo Vicario",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 18500000,
+          "fee_gap": -29.229303517266548,
+          "sport_gap": 19.04514101077089
+        },
+        {
+          "player": "Christopher Nkunku",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 60000000,
+          "fee_gap": -15.411594633609143,
+          "sport_gap": -44.567808038696064
+        },
+        {
+          "player": "Kai Havertz",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2023",
+          "fee": 75000000,
+          "fee_gap": 26.40562855127289,
+          "sport_gap": 29.387223770247417
+        },
+        {
+          "player": "Mateo Kovacic",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 29100000,
+          "fee_gap": -7.632143242899316,
+          "sport_gap": -7.241710529346875
+        },
+        {
+          "player": "Dominik Szoboszlai",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 70000000,
+          "fee_gap": 2.9177576774835243,
+          "sport_gap": -0.3432512363603806
+        },
+        {
+          "player": "Sandro Tonali",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2023",
+          "fee": 60800000,
+          "fee_gap": 12.137786874298644,
+          "sport_gap": -59.79173952013522
+        },
+        {
+          "player": "Nathan Collins",
+          "club": "Brentford",
+          "big": 0,
+          "season": "2023",
+          "fee": 26850000,
+          "fee_gap": -15.747087129269186,
+          "sport_gap": 18.625577215315694
+        },
+        {
+          "player": "Mason Mount",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 67700000,
+          "fee_gap": 8.752913014569822,
+          "sport_gap": -51.658354413401824
+        },
+        {
+          "player": "Pau Torres",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2023",
+          "fee": 33000000,
+          "fee_gap": -33.21997788074149,
+          "sport_gap": 6.053256627474795
+        },
+        {
+          "player": "Declan Rice",
+          "club": "Arsenal",
+          "big": 1,
+          "season": "2023",
+          "fee": 116600000,
+          "fee_gap": 26.25709471236432,
+          "sport_gap": 33.875209501090325
+        },
+        {
+          "player": "André Onana",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 50200000,
+          "fee_gap": 37.511964389005094,
+          "sport_gap": 15.405785481203367
+        },
+        {
+          "player": "Moussa Diaby",
+          "club": "Aston Villa",
+          "big": 0,
+          "season": "2023",
+          "fee": 55000000,
+          "fee_gap": -1.562776043536946,
+          "sport_gap": 8.109814498583304
+        },
+        {
+          "player": "Harvey Barnes",
+          "club": "Newcastle",
+          "big": 0,
+          "season": "2023",
+          "fee": 44000000,
+          "fee_gap": 35.665460002949985,
+          "sport_gap": -26.885370219237906
+        },
+        {
+          "player": "Anthony Elanga",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2023",
+          "fee": 22930000,
+          "fee_gap": -21.231118204425524,
+          "sport_gap": 31.954801331214867
+        },
+        {
+          "player": "Raúl Jiménez",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2023",
+          "fee": 6400000,
+          "fee_gap": 41.22561652570273,
+          "sport_gap": 6.737680414873822
+        },
+        {
+          "player": "Igor Julio",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2023",
+          "fee": 16500000,
+          "fee_gap": 62.72174212053285,
+          "sport_gap": 4.637974596973109
+        },
+        {
+          "player": "Lesley Ugochukwu",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 27000000,
+          "fee_gap": 40.692152895611436,
+          "sport_gap": -35.92225585429301
+        },
+        {
+          "player": "Axel Disasi",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 45000000,
+          "fee_gap": 59.169583241829685,
+          "sport_gap": 26.853050976659063
+        },
+        {
+          "player": "Josko Gvardiol",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 90000000,
+          "fee_gap": 52.96411111754718,
+          "sport_gap": 15.51412288103144
+        },
+        {
+          "player": "Robert Sánchez",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 23000000,
+          "fee_gap": -42.93143243221856,
+          "sport_gap": -51.59300135777639
+        },
+        {
+          "player": "Rasmus Højlund",
+          "club": "Man Utd",
+          "big": 1,
+          "season": "2023",
+          "fee": 79800000,
+          "fee_gap": 93.68731253780388,
+          "sport_gap": 32.83933458599417
+        },
+        {
+          "player": "Micky van de Ven",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 40000000,
+          "fee_gap": 35.90481408425333,
+          "sport_gap": 23.623173926724803
+        },
+        {
+          "player": "Wilson Odobert",
+          "club": "Burnley",
+          "big": 0,
+          "season": "2023",
+          "fee": 12000000,
+          "fee_gap": -26.432072213451967,
+          "sport_gap": 30.82401062727424
+        },
+        {
+          "player": "Moisés Caicedo",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 116000000,
+          "fee_gap": 21.91851545007565,
+          "sport_gap": 20.490551203879434
+        },
+        {
+          "player": "James Ward-Prowse",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2023",
+          "fee": 34800000,
+          "fee_gap": -6.274776260954683,
+          "sport_gap": 28.983373351168737
+        },
+        {
+          "player": "Wataru Endo",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 20000000,
+          "fee_gap": 341.184386545495,
+          "sport_gap": 24.860060497144755
+        },
+        {
+          "player": "Roméo Lavia",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 62100000,
+          "fee_gap": 15.1556103150991,
+          "sport_gap": -53.05347841900945
+        },
+        {
+          "player": "Tyler Adams",
+          "club": "Bournemouth",
+          "big": 0,
+          "season": "2023",
+          "fee": 26900000,
+          "fee_gap": 18.121831345736965,
+          "sport_gap": -57.01764129553926
+        },
+        {
+          "player": "Konstantinos Mavropanos",
+          "club": "West Ham",
+          "big": 0,
+          "season": "2023",
+          "fee": 20000000,
+          "fee_gap": -7.036343618556044,
+          "sport_gap": -9.612832648954694
+        },
+        {
+          "player": "Jérémy Doku",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 60000000,
+          "fee_gap": 24.171684782541686,
+          "sport_gap": -4.1594479042225245
+        },
+        {
+          "player": "Beto",
+          "club": "Everton",
+          "big": 0,
+          "season": "2023",
+          "fee": 25000000,
+          "fee_gap": 7.729450784602165,
+          "sport_gap": -8.546913241569008
+        },
+        {
+          "player": "Timothy Castagne",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2023",
+          "fee": 13000000,
+          "fee_gap": -54.34032291508376,
+          "sport_gap": 23.62202463411097
+        },
+        {
+          "player": "Carlos Baleba",
+          "club": "Brighton",
+          "big": 0,
+          "season": "2023",
+          "fee": 27000000,
+          "fee_gap": 184.2785392316336,
+          "sport_gap": 0.5960736114633178
+        },
+        {
+          "player": "Santiago Bueno",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2023",
+          "fee": 12000000,
+          "fee_gap": -29.71599589188001,
+          "sport_gap": -24.540945688936176
+        },
+        {
+          "player": "Brennan Johnson",
+          "club": "Tottenham",
+          "big": 1,
+          "season": "2023",
+          "fee": 55000000,
+          "fee_gap": 28.510038801463494,
+          "sport_gap": 27.700362708022297
+        },
+        {
+          "player": "Jean-Ricner Bellegarde",
+          "club": "Wolves",
+          "big": 0,
+          "season": "2023",
+          "fee": 15000000,
+          "fee_gap": 7.0138873734883,
+          "sport_gap": -30.478290426044026
+        },
+        {
+          "player": "Matheus Nunes",
+          "club": "Man City",
+          "big": 1,
+          "season": "2023",
+          "fee": 62000000,
+          "fee_gap": 60.8173770422508,
+          "sport_gap": -33.670352429823694
+        },
+        {
+          "player": "Cole Palmer",
+          "club": "Chelsea",
+          "big": 1,
+          "season": "2023",
+          "fee": 47000000,
+          "fee_gap": 64.48283656956158,
+          "sport_gap": 40.14850807473144
+        },
+        {
+          "player": "Rob Holding",
+          "club": "Crystal Palace",
+          "big": 0,
+          "season": "2023",
+          "fee": 1200000,
+          "fee_gap": -90.94143571264055,
+          "sport_gap": -50.328013653030645
+        },
+        {
+          "player": "Alex Iwobi",
+          "club": "Fulham",
+          "big": 0,
+          "season": "2023",
+          "fee": 25700000,
+          "fee_gap": -29.11316688812177,
+          "sport_gap": 14.340164430761405
+        },
+        {
+          "player": "Ryan Gravenberch",
+          "club": "Liverpool",
+          "big": 1,
+          "season": "2023",
+          "fee": 40000000,
+          "fee_gap": 29.168872583538906,
+          "sport_gap": -4.257350999430791
+        },
+        {
+          "player": "Nicolás Domínguez",
+          "club": "Nott'm Forest",
+          "big": 0,
+          "season": "2023",
+          "fee": 6650000,
+          "fee_gap": -73.37499860573202,
+          "sport_gap": -3.425371221952247
+        }
+      ]
+    }
+  }
+}
