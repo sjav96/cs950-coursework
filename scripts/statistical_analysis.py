@@ -237,6 +237,19 @@ def fee_analysis(d):
                          .groupby("big")["ratio"].median().to_dict()),
         "range": [float(lower),float(upper)],
     }
+    # Leave-one-club and leave-one-season checks retain the flexible elasticity.
+    def point(frame):
+        xx, names = matrix(frame, CONT, CATS)
+        bb = least_squares(xx, frame["log_fee"].to_numpy(float))
+        return pct(bb[names.index("big")])
+    results["leave_club"] = [
+        {"excluded": c, "estimate": point(paid.loc[paid["to_club_name"].ne(c)])}
+        for c in sorted(paid.loc[paid["big"].eq(1), "to_club_name"].unique())
+    ]
+    results["leave_season"] = [
+        {"excluded": int(s), "estimate": point(paid.loc[paid["season"].ne(s)])}
+        for s in sorted(paid["season"].unique())
+    ]
     # Model-based covariate adjustment: average every control except group
     # and log valuation. Back-transform adjusted log fees, not raw fees.
     averages = X.mean(axis=0)
@@ -259,6 +272,16 @@ def sport_analysis(d):
                                            sport["post_minutes"].ge(900)],"international"),
                "mean": float(sport["rating_post"].mean()),
                "sd": float(sport["rating_post"].std()), "groups": [], "follow_up": []}
+    # Check heteroskedasticity and clustering by either club or player.
+    sx, snames = matrix(sport, SPORT_CONT, SPORT_CATS)
+    sraw = sm.OLS(sport["rating_post"].to_numpy(), sx).fit()
+    variants = {
+        "HC3": sraw.get_robustcov_results(cov_type="HC3"),
+        "club": sraw.get_robustcov_results(cov_type="cluster", groups=sport["to_club_id"]),
+        "player": sraw.get_robustcov_results(cov_type="cluster", groups=sport["player_id"]),
+    }
+    k = snames.index("international")
+    results["international_pvalues"] = {name: float(fit.pvalues[k]) for name,fit in variants.items()}
     origin = sport.assign(origin=sport["origin_league"].replace({"GB1":"0_GB1"}))
     X, names = matrix(origin, ["big","rating_pre","age_at_transfer"],
                       ["position","season","origin"])
