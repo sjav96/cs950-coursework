@@ -1,0 +1,7 @@
+season,player_id,from_club_id,to_club_id,transfer_date,player_name,transfer_fee,transfer_status,within_registration_window
+2020,67063,1010,1237,2020-10-18,Danny Welbeck,0.0,unverified_new_arrival,False
+2020,85177,31,873,2020-10-14,Nathaniel Clyne,0.0,unverified_new_arrival,False
+2020,112988,180,11,2020-07-01,Cédric Soares,0.0,unverified_new_arrival,False
+2020,121477,1010,379,2020-10-12,Craig Dawson,0.0,unverified_new_arrival,False
+2020,173900,543,399,2020-07-01,Hélder Costa,17700000.0,unverified_new_arrival,False
+2020,348795,150,148,2020-07-01,Giovani Lo Celso,32000000.0,unverified_new_arrival,False
