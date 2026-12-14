@@ -1,43 +1,38 @@
-# Transfer fee premiums and player adaptation in the Premier League
+# CS950 — Transfer fee premiums and player adaptation in the Premier League
 
-CS950 – Foundations of Computational Data Analytics. The study covers eligible summer arrivals from the five major European leagues during 2018/19–2023/24.
+## Final analysis (Python)
 
-## Reproduce the reported statistics
-
-The archived analytical cohort is sufficient to reproduce the statistical analysis without downloading any large source datasets. From the repository root, with Node.js 20 or newer (no external Node dependencies):
-
-```sh
-node scripts/revised_analysis.mjs
-```
-
-The script regenerates `report/revised_results.json`. It includes the 1,000-draw destination-club bootstrap, group-held-out five-fold prediction, fee-model specification sensitivity (estimated versus unit valuation elasticity), alternate sample restrictions, integrity checks, and per-transfer residuals. Random seeds are fixed. The analysis uses recorded positive fees, not an estimate of total financial costs. The analysis is retrospective and observational.
-
-For independent Python point-estimate verification and figures:
+Use Python 3.11 or 3.12, from the repository root:
 
 ```sh
 python -m pip install -r requirements.txt
+python scripts/statistical_analysis.py
 jupyter lab
 ```
 
-Open `06_revised_research_questions.ipynb` with the working directory at the repository root, and run all cells. The notebook reads the archived cohort and the results JSON, independently checks point estimates and regenerates figures. The bootstrap intervals are produced by the Node script.
+The script writes the results JSON, influence and residual tables, and vector figures. Open **03_statistical_analysis.ipynb** for the guided analysis. It also runs the analysis and checks its point estimates against the independently recalculated reference in report/diagnostics_verified.json. The reference was generated directly from the published cohort and original valuation extract; it is retained as an audit cross-check, not an input to estimation. Bootstrap draws are fixed (1,000 draws, destination clubs sampled within Big Six and other groups). All analysis is now in Python.
 
-## Rebuild the analytical cohort from raw data (optional)
+## Data exploration and reconstruction (optional)
 
-The raw inputs are Transfermarkt-derived Player Scores and SofaScore seasonal ratings. The repository contains the raw extracts that fit GitHub's file limits and the official-transfer audit, plus the archived analytical cohort. The original large `appearances.csv` extract is intentionally not tracked. Obtain the matching source snapshot (not necessarily the current rolling Kaggle release) from the original project data and place it in the Transfermarkt data directory. A newer snapshot may contain revisions and will not necessarily regenerate the same cohort.
+01_data_exploration.ipynb describes the original exploration. 02_data_preparation.ipynb is the revised preparation pipeline, requiring the original local appearances.csv that exceeds GitHub's per-file limit. The final archived analytical cohort (data/processed/analysis_cohort_revised.csv) and raw dated valuations are sufficient for all final analyses without that large appearance file. The exact original Kaggle export date/version is not known; do not assume a newer rolling release reproduces this cohort. The committed raw snapshots have stable Git blob IDs: transfers.csv f0a216960ab91a5aec148e44679b90ce99477d50 (175,165 records); player_valuations.csv a9bb5f19329142dbcb27cbbd0c9986db5fa18bf4 (656,301 records); analytical cohort e0d8a262f50b86d1bfe23e55291f55368f9e3090 (378 rows). These are provenance identifiers, not a claim about a Kaggle version.
 
-Run `05_revised_data_preparation.ipynb` from the repository root to rebuild the cohort. The earlier notebooks 01–04 and the provisional cohort are retained for traceability, not required for reproducing the final results. Do not run the old preparation notebook as a replacement for the revised one.
+## Data audit
 
-The nine October 2020 arrivals have additional transfer-type labels applied in the revised analysis script and Python verification notebook, so the unlabelled records in the preparation output are not an inconsistency. Source: [Premier League summer 2020 register](https://www.premierleague.com/en/news/1674059) and [deadline-day register](https://www.premierleague.com/en/news/1850822). The remaining 133 unmarked arrivals are intentionally not treated as confirmed permanent transfers. The six effective-date exceptions remain outside the analysed cohort.
+- Correcting the 2020 international window (5 October) recovers nine arrivals including Thomas Partey and Raphinha; six effective-date exceptions remain in window_review.csv. Transfer dates are not necessarily registration dates. The analysis labels the nine recovered arrivals using the official summer register; 133 other transfers remain unmarked.
+- Reviewed aliases include Łukasz Fabiański, Sokratis and Valentino Livramento. Missing ratings are not imputed. The rating_minutes_review.csv lists remaining cases for inspection.
+- Nicolas Pépé's zero-minute contradiction was corrected to 2,010 from the independent Arsenal 2019/20 league statistics. A rapid subsequent transfer within 30 days flags loan-back or other early exits, e.g. William Saliba. Recorded zero fees are not necessarily free transfers.
+- 378 arrivals represent 341 players and 27 destinations. Five-year follow-up is not implied: the second-year comparison concerns only same-destination players with all required ratings, through 2023/24.
+- The earlier analysis snapshots and superseded notebooks are under archive/. They are not part of the final run order.
+
+## Methods and interpretation
+
+The positive fee difference survives outlier exclusion, Huber regression and earlier-valuation 2SLS. The data disfavour unit elasticity, but IV depends on unverified exclusion/error-independence assumptions. Club-bootstrap intervals are approximate because only six clubs are in the Big Six; repeated players are also considered in alternative standard errors. Origin-league comparisons are exploratory (Holm correction provided), and the residual-performance analysis is retrospective rather than causal.
 
 ## Sources
 
-- [Transfermarkt-derived Player Scores (Kaggle)](https://www.kaggle.com/datasets/davidcariboo/player-scores); [source pipeline](https://github.com/dcaribou/transfermarkt-datasets).
-- [SofaScore Football Player Ratings 2017–2024 (Kaggle)](https://www.kaggle.com/datasets/akshankrithick/sofascore-seasonwise-ratings-football-soccer).
-- Premier League summer registers and window announcements; individual URLs are retained in the transfer audit and preparation notebook.
-- [FBref Arsenal 2019/20 playing time](https://fbref.com/en/squads/18bb7c10/2019-2020/c9/Arsenal-Stats-Premier-League) for the independently corrected Nicolas Pépé league-minute value.
+- [Transfermarkt-derived Player Scores](https://www.kaggle.com/datasets/davidcariboo/player-scores) and [source pipeline](https://github.com/dcaribou/transfermarkt-datasets).
+- [SofaScore seasonal ratings](https://www.kaggle.com/datasets/akshankrithick/sofascore-seasonwise-ratings-football-soccer).
+- [Premier League summer 2020 register](https://www.premierleague.com/en/news/1674059); additional source URLs are in the original verification table and preparation notebook.
+- [FBref Arsenal 2019/20](https://fbref.com/en/squads/18bb7c10/2019-2020/c9/Arsenal-Stats-Premier-League).
 
-## Interpretation and limitations
-
-The estimated log-fee model gives a +30.6% Big Six fee difference, but fixing valuation elasticity to one yields −2.0% with an interval spanning zero. These are distinct specifications. The first-season origin association remains negative with a higher playing-time threshold; the second-season follow-up is a selected same-destination sample. The residual correlations are weak; the model for participation has limited out-of-fold predictive accuracy. Missing ratings and unobserved contract terms, wages, injuries and team quality limit the conclusions. Six Big Six destination clusters and repeated player arrivals also constrain uncertainty estimates.
-
-The report is a separate PDF for assessment. File paths and execution details are deliberately confined to this repository documentation.
+The assessment PDF is distributed separately; its source and figures are available in the report package. File paths and commands are intentionally confined to this documentation.
