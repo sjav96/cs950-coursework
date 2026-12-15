@@ -13,6 +13,7 @@ from statsmodels.stats.multitest import multipletests
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -364,27 +365,33 @@ def efficiency_analysis(paid):
     return results
 
 def fee_figure(frame, intercept, beta, elasticity):
-    fig, ax = plt.subplots(figsize=(3.45, 2.85), layout="constrained")
+    fig, ax = plt.subplots(figsize=(3.2, 2.57), layout="constrained")
+    fig.get_layout_engine().set(w_pad=3/72, h_pad=3/72)
     for g, marker, label in [(0,"o","Other PL"),(1,"o","Big Six")]:
         subset = frame.loc[frame["big"].eq(g)]
         ax.scatter(subset["prior_value_eur"]/1e6, subset["adjusted_fee_m"],
                    s=13, marker=marker, facecolors="black" if g else "none",
-                   edgecolors="black", linewidths=.55, label=f"{label} (n={len(subset)})")
+                   edgecolors="black", linewidths=.55, label=f"{label} ({len(subset)})")
     x = np.geomspace(frame["prior_value_eur"].min()/1e6,
                      frame["prior_value_eur"].max()/1e6, 150)
     ax.plot(x,np.exp(intercept+elasticity*np.log(x*1e6))/1e6,":",color="black",
-            label=f"Other fit (slope {elasticity:.2f})")
+            label="_nolegend_")
     ax.plot(x,np.exp(intercept+beta+elasticity*np.log(x*1e6))/1e6,"-",color="black",
-            label=f"Big Six fit (+{pct(beta):.0f}%)")
-    ax.plot(x,x,"--",color=".55",label="Fee = valuation")
+            label="_nolegend_")
+    ax.plot(x,x,"--",color=".55",label="_nolegend_")
     ax.set(xscale="log",yscale="log",xlabel="Prior valuation (€m)",ylabel="Adjusted fee (€m)")
-    ax.legend(loc="upper left", frameon=False, fontsize=10, handlelength=1.4,
-              labelspacing=.2)
+    plain = FuncFormatter(lambda v, _: f"{v:g}")
+    ax.xaxis.set_major_formatter(plain)
+    ax.yaxis.set_major_formatter(plain)
+    # Fitted lines are explained in the report caption, not the legend.
+    ax.legend(loc="upper left", frameon=False, fontsize=10.5, handlelength=.7,
+              handletextpad=.35, labelspacing=.12, borderaxespad=.35)
     fig.savefig(FIGURES / "fee_vs_valuation.pdf")
     plt.close(fig)
 
 def efficiency_figure(points):
-    fig, ax = plt.subplots(figsize=(3.45,2.75),layout="constrained")
+    fig, ax = plt.subplots(figsize=(3.2,2.45),layout="constrained")
+    fig.get_layout_engine().set(w_pad=3/72, h_pad=3/72)
     for g, label in [(0,"Other PL"),(1,"Big Six")]:
         s = points.loc[points["big"].eq(g)]
         # Plot log fee residual, so the displayed axis is symmetric in log space.
@@ -394,15 +401,14 @@ def efficiency_figure(points):
     ax.axhline(0,color=".6",lw=.7)
     ax.axvline(0,color=".6",lw=.7)
     ax.set(xlabel="Log(actual fee / predicted fee)",ylabel="Rating residual")
-    ax.legend(frameon=False,fontsize=10)
     fig.savefig(FIGURES / "spending_efficiency.pdf")
     plt.close(fig)
 
 def run_analysis():
     REPORT.mkdir(exist_ok=True)
     FIGURES.mkdir(exist_ok=True)
-    plt.rcParams.update({"font.family":"serif","font.size":10,
-                         "axes.labelsize":10,"xtick.labelsize":10,"ytick.labelsize":10})
+    plt.rcParams.update({"font.family":"serif","font.size":10.5,
+                         "axes.labelsize":10.5,"xtick.labelsize":10.5,"ytick.labelsize":10.5})
     d = load_cohort()
     paid, fee = fee_analysis(d)
     results = {"fee":fee,"adaptation":sport_analysis(d),
